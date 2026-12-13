@@ -1,0 +1,148 @@
+@use 'sass:color';
+@use 'tokens' as *;
+@use 'mixins' as *;
+
+.button {
+	@include flex($justify: center, $gap: .5rem);
+	@include focus-ring;
+	display: inline-flex;
+	max-inline-size: 100%;
+	padding: .75rem clamp(1.25rem, 3vw, 2.625rem);
+	border: 1px solid transparent;
+	border-radius: 100vmax;
+	background: color.adjust($theme-primary, $lightness: -10%, $space: hsl);
+	color: $text;
+	font: 400 1rem / 1.5 $font-family;
+	letter-spacing: 1px;
+	text-align: center;
+	text-decoration: none;
+	cursor: pointer;
+
+	&:hover {
+		color: $text;
+		background: color.adjust($theme-primary, $lightness: -5%, $space: hsl);
+		border-color: rgb(255 255 255 / 60%);
+	}
+}
+
+.button-small {
+	align-self: flex-start;
+	padding: .5rem 1.375rem;
+	font-size: .875rem;
+	font-weight: 200;
+}
+
+.button-email {
+	padding: .625rem 1.25rem;
+	font-size: 2.2rem;
+}
+
+.social-link {
+	@include flex($justify: center, $gap: 0);
+	@include focus-ring;
+	inline-size: clamp(2.3rem, 4vw, 2.8rem);
+	aspect-ratio: 1;
+	border-radius: 50%;
+	background: color.adjust($theme-tertiary, $lightness: 18%, $space: hsl);
+	text-decoration: none;
+
+	&:hover {
+		background: color.adjust($theme-secondary, $lightness: -20%, $space: hsl);
+	}
+}
+
+.profile-icon {
+	inline-size: 60%;
+	block-size: 60%;
+	fill: $text;
+}
+
+.projects-page {
+	background: color.adjust($theme-secondary, $lightness: -8%, $space: hsl);
+}
+
+.project-list {
+	@include content($max-width: 100rem);
+	@include flex($align: stretch, $justify: space-evenly, $gap: clamp(1.5rem, 4vw, 3rem), $wrap: wrap);
+	padding-block: 2.5rem;
+}
+
+.project-card {
+	@include stack($gap: 0);
+	flex: 0 1 23rem;
+	min-inline-size: 0;
+	overflow: hidden;
+	border-radius: .25rem;
+	background: #fff;
+	color: $text-muted;
+	box-shadow: .5rem .5rem 1.65rem rgb(0 0 0 / 35%);
+
+	a:not(.button) {
+		color: color.adjust($theme-tertiary, $lightness: 30%, $space: hsl);
+		font-weight: 500;
+		text-decoration: none;
+
+		&:hover {
+			color: color.adjust($theme-tertiary, $lightness: 10%, $space: hsl);
+		}
+	}
+}
+
+.project-card-media {
+	display: block;
+
+	img {
+		inline-size: 100%;
+	}
+}
+
+.project-card-body {
+	@include stack($gap: .75rem);
+	flex: 1;
+	padding: 1.25rem;
+
+	.button {
+		margin-block-start: auto;
+	}
+}
+
+.project-card-title {
+	font-size: clamp(1.2rem, 1rem + .5vw, 1.4375rem);
+}
+
+.project-card-tech {
+	font-size: .8rem;
+}
+
+.project-detail {
+	@include stack($gap: 1.5rem);
+	min-block-size: calc(100svh - var(--header-height));
+	padding-block: 1.5rem;
+}
+
+.project-description {
+	@include stack;
+	color: #d4e2e6;
+}
+
+.project-tools {
+	font-size: .875rem;
+}
+
+.project-embed, .project-gallery {
+	@include content;
+}
+
+.project-embed iframe {
+	display: block;
+	margin-inline: auto;
+}
+
+.project-gallery {
+	@include stack($gap: 1.5rem, $align: center);
+
+	img {
+		padding-block-end: .75rem;
+		border-block-end: .15rem dashed $theme-secondary;
+	}
+}
