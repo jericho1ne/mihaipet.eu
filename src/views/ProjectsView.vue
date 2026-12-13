@@ -4,19 +4,19 @@ import projects from '../data/projects.json'
 </script>
 
 <template>
-	<section>
-		<div class="jumbotron text-center">
-			<h1 class="jumbotron-heading">Sample Projects</h1>
-			<p>Specializing in single-page web apps, SEO (site ranking), E-commerce templates (Wordpress+WooCommerce, Shopify), Android and iOS mobile apps.<br><br></p>
-		</div>
-		<div class="container-fluid text-muted">
-			<div class="row">
-				<ProjectCard v-for="project in projects" :key="project.slug" :project="project" />
+	<section class="projects-page">
+		<header class="page-intro">
+			<div class="page-content">
+				<h1>Sample Projects</h1>
+				<p>Specializing in single-page web apps, SEO (site ranking), E-commerce templates (Wordpress+WooCommerce, Shopify), Android and iOS mobile apps.</p>
 			</div>
+		</header>
+		<div class="project-list">
+			<ProjectCard v-for="project in projects" :key="project.slug" :project="project" />
 		</div>
-		<div class="jumbotron text-center bottom">
-			<p class="lead">Do you have a project that you'd like to launch?</p>
-			<p><a href="mailto:hello@mihaipet.eu" class="btn btn-primary emoji" aria-label="Email" title="Email">✉️</a></p>
-		</div>
+		<footer class="page-callout">
+			<p>Do you have a project that you'd like to launch?</p>
+			<a href="mailto:hello@mihaipet.eu" class="button button-email" aria-label="Email" title="Email">✉️</a>
+		</footer>
 	</section>
 </template>

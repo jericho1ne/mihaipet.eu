@@ -1,0 +1,87 @@
+@use 'sass:color';
+@use 'tokens' as *;
+@use 'mixins' as *;
+
+:root {
+	--header-height: 2.5rem;
+	font-family: $font-family;
+	color: $text;
+	background: $background;
+	font-synthesis: none;
+	text-size-adjust: 100%;
+
+	@include from {
+		--header-height: 3.0625rem;
+	}
+}
+
+*, *::before, *::after {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	font-size: clamp(.8125rem, .7rem + .35vw, 1rem);
+	font-weight: 200;
+	line-height: 1.85;
+}
+
+#app {
+	min-block-size: 100svh;
+}
+
+main {
+	padding-block-start: var(--header-height);
+}
+
+h1, h2, h3, h4, h5, h6, p {
+	margin: 0;
+	overflow-wrap: break-word;
+}
+
+h1, h2, h3, h4, h5, h6 {
+	font-weight: 200;
+	line-height: 1.25;
+}
+
+h1 {
+	font-size: clamp(1.8rem, 1.4rem + 1vw, 2.25rem);
+}
+
+a {
+	@include focus-ring;
+	color: inherit;
+	font-weight: 300;
+	text-underline-offset: .2em;
+	transition: color .2s ease, background-color .2s ease, border-color .2s ease;
+
+	&:hover {
+		color: color.adjust($theme-tertiary, $lightness: 50%, $space: hsl);
+	}
+}
+
+img, svg {
+	vertical-align: middle;
+}
+
+img {
+	display: block;
+	max-inline-size: 100%;
+	block-size: auto;
+}
+
+hr {
+	inline-size: 100%;
+	margin-block: 1.5rem;
+	border: 0;
+	border-block-start: 1px solid rgb(0 0 0 / 12%);
+}
+
+iframe {
+	max-inline-size: 100%;
+	border: 0;
+}
+
+[id] {
+	scroll-margin-block-start: calc(var(--header-height) + 1rem);
+}

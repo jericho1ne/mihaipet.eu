@@ -1,21 +1,12 @@
-ModPagespeed off
+RewriteEngine On
 
-RewriteEngine on
-RewriteBase /
+# Redirect old app URLs while leaving the cycling archive and static files alone.
+RewriteCond %{THE_REQUEST} \s/+index\.html[?\s] [NC]
+RewriteRule ^index\.html$ / [R=301,L]
+RewriteRule ^(projects|film-and-photo|tutorials)\.html$ /$1 [R=301,L]
+RewriteRule ^project/([^/]+)\.html$ /project/$1 [R=301,L]
 
-# remove trailing slash if not a directory
-RewriteCond %{REQUEST_FILENAME} !-d
-
-# forward request to html file, **but don't redirect (bot friendly)**
+# Vue Router handles application routes; real assets and directories stay static.
 RewriteCond %{REQUEST_FILENAME} !-f
-
-# Also check that file exists on the server to avoid rewrite loop (500 error)
-RewriteCond %{REQUEST_FILENAME}.html -f
-
-# Remove both file extension and trailing slash; 301 redirect for SEO
-RewriteRule ^(.+[^/])$ $1.html [R=301,L,NC]
-# (Add R=301 for prod, remove for dev/testing)
-
-# Redirect all 404s to home page
-FallbackResource /index.html
-# ErrorDocument 404 /index.html
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.html [L]

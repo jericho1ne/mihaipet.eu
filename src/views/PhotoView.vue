@@ -1,25 +1,16 @@
 <template>
-<section>
-	<div class="jumbotron text-center">
-		<div class="row">&nbsp;</div>
-
-		<div class="container">
-			<h1 class="jumbotron-heading">Moving and Still Pictures</h1>
-			<p class="text-muted">
+	<section class="photo-page">
+		<div class="page-content">
+			<h1>Moving and Still Pictures</h1>
+			<p class="page-description">
 				Various daytime imagery of the great outdoors, night time urban landscapes, and live music events shot in the last decade or so.
 			</p>
 			<hr>
-			<p><a href="https://vimeo.com/jericho1ne" class="btn btn-primary">Vimeo Short Films</a></p>
-			<p><a href="https://www.flickr.com/photos/jericho1ne/tags/eventsportraits" class="btn btn-primary">Events and Portraits</a></p>
-			<p><a href="https://flickr.com/photos/jericho1ne/tags/worthy" class="btn btn-primary">Outdoor/Night Scenery</a></p>
-
+			<div class="photo-links">
+				<a href="https://vimeo.com/jericho1ne" class="button">Vimeo Short Films</a>
+				<a href="https://www.flickr.com/photos/jericho1ne/tags/eventsportraits" class="button">Events and Portraits</a>
+				<a href="https://flickr.com/photos/jericho1ne/tags/worthy" class="button">Outdoor/Night Scenery</a>
+			</div>
 		</div>
-	</div>
-
-	<div class="container text-muted text-center">
-		<div class="row text-center">
-			&nbsp;
-		</div>
-	</div>
-</section>
+	</section>
 </template>
