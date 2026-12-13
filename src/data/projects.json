@@ -67,7 +67,7 @@
 		"tech": "Springy.js, jQuery, Photoshop",
 		"detail": " Icons represent each \"Actor\" involved, Colors denote Connection types, and Line types define Actual vs Planned payoffs. Featured on <a href=\"http://thefieldsofgreen.com/2015/06/19/fifa-infographic/\">USA Today's Fields of Green</a>. Collaborative project with <a href=\"https://uscpublicdiplomacy.org/users/rook_campbell\">Rook Campbell, PhD</a>.",
 		"button": "Live Demo",
-		"link": "project/fifa-gate.html",
+		"link": "/project/fifa-gate",
 		"media": {
 			"embed": "<iframe src='http://mihaipet.eu/media/projects/visualization-fifagate' width='100%' height='700' frameborder='0' allowfullscreen webkitallowfullscreen mozallowfullscreen oallowfullscreen msallowfullscreen></iframe>",
 			"thumb": "project/fifa-gate.jpg",
@@ -83,7 +83,7 @@
 		"tech": "CartoDB, MySQL",
 		"detail": "A visualization of 210 live music events taking place at 87 different venues across Los Angeles, over the course of a week. Data scraped from Ticketfly.",
 		"button": "Live Demo",
-		"link": "project/mapping-live-music.html",
+		"link": "/project/mapping-live-music",
 		"media": {
 			"embed": "<iframe src='https://jericho1ne.carto.com/viz/e2d9efda-4c42-11e3-b6c4-a779afcc8bc7/embed_map' width='100%' height='520' frameborder='0' allowfullscreen webkitallowfullscreen mozallowfullscreen oallowfullscreen msallowfullscreen></iframe>",
 			"thumb": "project/live-shows.jpg",
@@ -129,7 +129,7 @@
 		"tech": "Titanium Appcelerator, Xcode, Javascript, MySQL, PHP",
 		"detail": "",
 		"button": "Screenshots",
-		"link": "project/waterbowl-mobile-app.html",
+		"link": "/project/waterbowl-mobile-app",
 		"media": {
 			"thumb": "project/waterbowl.jpg",
 			"images": [
@@ -147,7 +147,7 @@
 		"tech": "CartoDB",
 		"detail": "Created with CartoDB using a publicly available dataset.",
 		"button": "Live Demo",
-		"link": "project/oahu-traffic-incidents.html",
+		"link": "/project/oahu-traffic-incidents",
 		"media": {
 			"embed": "<iframe width='90%' height='600px' frameborder='0' src='http://cdb.io/1azFtsJ'></iframe>",
 			"thumb": "project/oahu-traffic-incidents.jpg",

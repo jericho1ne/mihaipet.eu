@@ -5,20 +5,20 @@ defineProps<{ project: Project }>()
 </script>
 
 <template>
-	<section :id="project.slug" class="jumbotron-sm text-center">
-		<div class="container">
-			<h1 class="jumbotron-heading cover-heading">{{ project.title }}</h1>
-			<div class="text-muted">
-				<h5 v-html="project.subtitle"></h5>
-				<h5 v-if="project.detail" v-html="project.detail"></h5>
+	<section :id="project.slug" class="project-detail">
+		<div class="page-content">
+			<h1>{{ project.title }}</h1>
+			<div class="project-description">
+				<p v-html="project.subtitle"></p>
+				<p v-if="project.detail" v-html="project.detail"></p>
 			</div>
 			<hr>
-			<h6>Tools used: {{ project.tech }}</h6>
+			<p class="project-tools">Tools used: {{ project.tech }}</p>
 		</div>
-		<div v-if="project.media.embed" class="container text-center" v-html="project.media.embed"></div>
-		<div class="container text-center">
+		<div v-if="project.media.embed" class="project-embed" v-html="project.media.embed"></div>
+		<div v-if="project.media.images.length" class="project-gallery">
 			<div v-for="image in project.media.images" :key="image">
-				<img class="img-fluid" :src="`/project/${image}`" :alt="`${project.title} screenshot`" loading="lazy">
+				<img :src="`/project/${image}`" :alt="`${project.title} screenshot`" loading="lazy">
 			</div>
 		</div>
 	</section>

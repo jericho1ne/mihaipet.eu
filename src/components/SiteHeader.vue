@@ -1,22 +1,23 @@
 <script setup lang="ts">
-defineProps<{ page: string; project: boolean }>()
+import { RouterLink, useRoute } from 'vue-router'
+
+const route = useRoute()
 
 const links = [
-	{ page: 'index', href: '/index.html', label: 'Home' },
-	{ page: 'projects', href: '/projects.html', label: 'Projects' },
-	{ page: 'film-and-photo', href: '/film-and-photo.html', label: 'Film & Photo' },
+	{ href: '/', label: 'Home' },
+	{ href: '/projects', label: 'Projects' },
+	{ href: '/film-and-photo', label: 'Film & Photo' },
 ]
 </script>
 
 <template>
-	<header id="menu-bar">
-		<nav class="nav navbar-default nav-masthead justify-content-center align-items-center" aria-label="Main navigation">
-			<a v-if="project" class="nav-link active" href="/projects.html">&lt; Back</a>
+	<header class="site-header">
+		<nav class="site-nav" aria-label="Main navigation">
+			<RouterLink v-if="route.meta.project" class="site-nav-link" to="/projects">&lt; Back</RouterLink>
 			<template v-else>
-				<a v-for="link in links" :key="link.page"
-					class="nav-link" :class="{ active: page === link.page }"
-					:aria-current="page === link.page ? 'page' : undefined"
-					:href="link.href">{{ link.label }}</a>
+				<RouterLink v-for="link in links" :key="link.href"
+					class="site-nav-link" exact-active-class="is-active"
+					:to="link.href">{{ link.label }}</RouterLink>
 			</template>
 		</nav>
 	</header>

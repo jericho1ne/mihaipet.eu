@@ -1,73 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset
-      xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-      xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
-            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
-<url>
-  <loc>https://mihaipet.eu/</loc>
-  <changefreq>monthly</changefreq>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://mihaipet.eu/index.html</loc>
-  <changefreq>monthly</changefreq>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://mihaipet.eu/projects.html</loc>
-  <changefreq>weekly</changefreq>
-  <priority>1.00</priority>
-</url>
-<url>
-  <loc>https://mihaipet.eu/film-and-photo.html</loc>
-  <changefreq>weekly</changefreq>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://mihaipet.eu/media/mihai-peteu-resume.pdf</loc>
-  <lastmod>2017-08-28T06:26:37+00:00</lastmod>
-  <changefreq>weekly</changefreq>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://mihaipet.eu/project/fifa-gate.html</loc>
-  <changefreq>weekly</changefreq>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://mihaipet.eu/project/mapping-live-music.html</loc>
-  <changefreq>weekly</changefreq>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://mihaipet.eu/project/waterbowl-mobile-app.html</loc>
-  <changefreq>weekly</changefreq>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://mihaipet.eu/project/oahu-traffic-incidents.html</loc>
-  <changefreq>weekly</changefreq>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://mihaipet.eu/media/projects/visualization-fifagate/</loc>
-  <changefreq>weekly</changefreq>
-  <priority>0.51</priority>
-</url>
-<url>
-  <loc>https://mihaipet.eu/project/index.html</loc>
-  <changefreq>weekly</changefreq>
-  <priority>0.51</priority>
-</url>
-<url>
-  <loc>https://mihaipet.eu/project/projects.html</loc>
-  <changefreq>weekly</changefreq>
-  <priority>0.51</priority>
-</url>
-<url>
-  <loc>https://mihaipet.eu/project/film-and-photo.html</loc>
-  <changefreq>weekly</changefreq>
-  <priority>0.51</priority>
-</url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+	<url><loc>https://mihaipet.eu/</loc></url>
+	<url><loc>https://mihaipet.eu/projects</loc></url>
+	<url><loc>https://mihaipet.eu/tutorials</loc></url>
+	<url><loc>https://mihaipet.eu/film-and-photo</loc></url>
+	<url><loc>https://mihaipet.eu/project/starter-kit-media</loc></url>
+	<url><loc>https://mihaipet.eu/project/find-some-coffee</loc></url>
+	<url><loc>https://mihaipet.eu/project/wild-pony-swimwear</loc></url>
+	<url><loc>https://mihaipet.eu/project/law-offices</loc></url>
+	<url><loc>https://mihaipet.eu/project/fifa-gate</loc></url>
+	<url><loc>https://mihaipet.eu/project/mapping-live-music</loc></url>
+	<url><loc>https://mihaipet.eu/project/middle-of-june</loc></url>
+	<url><loc>https://mihaipet.eu/project/renova-bikes</loc></url>
+	<url><loc>https://mihaipet.eu/project/waterbowl-mobile-app</loc></url>
+	<url><loc>https://mihaipet.eu/project/oahu-traffic-incidents</loc></url>
+	<url><loc>https://mihaipet.eu/cycling/</loc></url>
 </urlset>

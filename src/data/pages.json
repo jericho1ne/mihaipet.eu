@@ -1,22 +1,22 @@
 [
 	{
-		"file": "index",
 		"title": "Mihai Peteu - Front End Software Developer based in Los Angeles",
-		"description": "I build web apps, visualize data, and tell stories with my camera. "
+		"description": "I build web apps, visualize data, and tell stories with my camera. ",
+		"path": "/"
 	},
 	{
-		"file": "projects",
 		"title": "Custom e-commerce websites, Mobile Apps, Data Viz",
-		"description": "Specializing in responsive single page apps, E-commerce integrations, SEO / site ranking, mobile applications, and Data Visualization."
+		"description": "Specializing in responsive single page apps, E-commerce integrations, SEO / site ranking, mobile applications, and Data Visualization.",
+		"path": "/projects"
 	},
-    {
-		"file": "tutorials",
+	{
 		"title": "How to guides, talks, and slide decks.",
-		"description": ""
+		"description": "",
+		"path": "/tutorials"
 	},
-    {
-		"file": "film-and-photo",
+	{
 		"title": "Photography and Film",
-		"description": "Urban nighttime landscapes, outdoor daytime landscapes, and various short films."
+		"description": "Urban nighttime landscapes, outdoor daytime landscapes, and various short films.",
+		"path": "/film-and-photo"
 	}
 ]
