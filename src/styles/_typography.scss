@@ -1,0 +1,36 @@
+@use 'tokens' as *;
+
+h1 { font-size: $h1FontSize; }
+h2 { font-size: $h2FontSize; }
+h3 { font-size: $h3FontSize; }
+h4 { font-size: $h4FontSize; }
+h5 { font-size: $h5FontSize; }
+h6 { font-size: $h6FontSize; }
+
+h1, h2, h3, h4, h5, h6 {
+    @extend %heading-font-normal;
+}
+
+// Body fonts
+%body-font-light {
+    font-family: $font-family-body;
+    font-weight: $font-weight-light;
+}
+%body-font-normal {
+    font-family: $font-family-body;
+    font-weight: $font-weight-normal;
+}
+%body-font-heavy {
+    font-family: $font-family-body;
+    font-weight: $font-weight-heavy;
+}
+
+// Heading fonts
+%heading-font-bold {
+    font-family: $font-family-header;
+    font-weight: 400;
+}
+%heading-font-normal {
+    font-family: $font-family-header;
+    font-weight: 200;
+}

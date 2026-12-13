@@ -1,42 +1,32 @@
 {
-  "name": "mihaipet.eu",
-  "version": "1.0.0",
-  "description": "Personal website.",
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/jericho1ne/mihaipet.eu"
-  },
-  "main": "index.html",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "serve": "gulp serve",
-    "dev": "npm run serve"
-  },
-  "author": "",
-  "license": "ISC",
-  "devDependencies": {
-    "babel-core": "^6.26.3",
-    "babel-loader": "^7.1.2",
-    "babel-preset-es2015": "^6.24.1",
-    "browser-sync": "^2.26.14",
-    "del": "^3.0.0",
-    "fs": "0.0.1-security",
-    "gulp": "^3.9.1",
-    "gulp-babel": "^7.0.0",
-    "gulp-headerfooter": "^1.0.3",
-    "gulp-rename": "^1.2.2",
-    "gulp-sass": "^3.1.0",
-    "gulp-sourcemaps": "^2.6.1",
-    "gulp-template": "^4.0.0",
-    "gulp-uglify": "^3.0.0",
-    "gulp-util": "^3.0.8",
-    "merge-stream": "^1.0.1",
-    "q": "^1.5.0",
-    "through2": "^2.0.3",
-    "webpack": "^3.8.1",
-    "webpack-stream": "^4.0.0"
-  },
-  "dependencies": {
-    "natives": "^1.1.6"
-  }
+	"name": "mihaipet.eu",
+	"version": "1.0.0",
+	"private": true,
+	"type": "module",
+	"description": "Personal website.",
+	"packageManager": "pnpm@10.25.0",
+	"engines": {
+		"node": "^22.12.0 || >=24.0.0"
+	},
+	"scripts": {
+		"dev": "vite",
+		"build": "pnpm check && vite build",
+		"preview": "vite preview",
+		"check": "vue-tsc --noEmit",
+		"typecheck": "pnpm check",
+		"clean": "pnpm store prune && rm -rf node_modules && pnpm install"
+	},
+	"dependencies": {
+		"d3-force": "^3.0.1",
+		"vue": "^3.5.47"
+	},
+	"devDependencies": {
+		"@types/d3-force": "^3.0.10",
+		"@types/node": "^24.10.0",
+		"@vitejs/plugin-vue": "^6.1.1",
+		"sass": "^1.109.0",
+		"typescript": "~5.9.3",
+		"vite": "^8.4.2",
+		"vue-tsc": "^3.4.1"
+	}
 }

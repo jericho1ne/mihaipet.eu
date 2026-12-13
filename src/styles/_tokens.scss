@@ -1,0 +1,68 @@
+@use 'sass:color';
+//
+// Variables
+//
+
+// Theme colors
+//
+// old
+// http://paletton.com/#uid=43j0I0kwNvZjLDjp8yAyToSDMjy
+// new
+// http://paletton.com/#uid=43o0u0kwNvZjLDjp8yAyToSDMjy
+$theme-primary:    #04617B;  // blueish
+$theme-secondary:  #FFC337;  // yellowish
+$theme-tertiary:   #024C61;  // darker blue
+
+$theme-accent:     #FF8100;  // orange
+
+
+// Grays
+$gray-base:        #ccc;
+
+$gray-darker:      color.adjust($gray-base, $lightness: -40%, $space: hsl);
+$gray-dark:        color.adjust($gray-base, $lightness: -20%, $space: hsl);
+
+$gray-light:       color.adjust($gray-base, $lightness: 70%, $space: hsl);
+$gray-lighter:     color.adjust($gray-base, $lightness: 85%, $space: hsl);
+$gray-lightest:    color.adjust($gray-base, $lightness: 98%, $space: hsl);
+
+$secondary-lighter: color.adjust($theme-secondary, $lightness: 34%, $space: hsl);
+$tertiary-lighter: color.adjust($theme-tertiary, $lightness: 10%, $space: hsl);
+
+//
+// Fonts
+//
+
+// Header fonts (serif)
+$font-family-header: 'Montserrat', Times, serif;
+// Body fonts (sans serif)
+// $font-family-header: 'Roboto Slab', Times, serif;
+$font-family-body: 'Montserrat', Helvetica, sans-serif;
+
+// $h1FontSize: 1.78em;
+// $h2FontSize: 1.4em;
+// $h3FontSize: 1em;
+// $h4FontSize: .82em;
+// $h5FontSize: .68em;
+// $h6FontSize: .5em;
+
+// Preset sizes
+$font-size-xs:  12px;
+$font-size-sm:  14px;
+$font-size-base:16px;
+$font-size-lg:  18px;
+$font-size-xl:  22px;
+$font-size-xxl: 32px;
+
+$h1FontSize: 36px;
+$h2FontSize: 30px;
+$h3FontSize: 26px;
+$h4FontSize: 23px;
+$h5FontSize: 17px;
+$h6FontSize: 14px;
+
+// Weights
+$font-weight-light: 200;
+$font-weight-normal: 400;
+$font-weight-heavy: 600;
+
